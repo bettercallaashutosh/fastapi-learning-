@@ -1,0 +1,22 @@
+{
+    "S1":{
+        "name" : "ADITYA DESHWAL" ,
+        "age"  : 18 , 
+        "email" : "adityadeshwal0001@gmail.com" , 
+        "marks" : 87 
+    } , 
+
+    "S2": {
+        "name" : "SANSKAR" , 
+        "age"  : 19 , 
+        "email"  : "sanskar432@gmail.com" , 
+        "marks" : 76
+    } , 
+
+    "S3" : {
+        "name" : "CHANCHAL" , 
+        "age" : 21 , 
+        "email" : "chanchal123@gmail.com" , 
+        "marks" : 98 
+    }
+}
